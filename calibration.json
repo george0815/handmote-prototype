@@ -1,0 +1,23 @@
+{
+  "region": [
+    0.23246972680091857,
+    0.14505248188972472,
+    0.9514198112487793,
+    0.8833417701721191
+  ],
+  "pointer_source": "palm",
+  "min_cutoff": 1.0,
+  "beta": 0.5,
+  "filter_on": true,
+  "predict_on": true,
+  "flip_roll": false,
+  "flip_pitch": false,
+  "tilt_lock": false,
+  "swing_on": 2.2,
+  "swing_min_g": 2.6,
+  "swing_style": "waggle",
+  "motion_events": false,
+  "invert_x": false,
+  "invert_y": false,
+  "gain": 2.313060765624999
+}

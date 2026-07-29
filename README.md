@@ -1,7 +1,4 @@
-# handmote-prototype
-
-
-Python prototype that aims to turn a webcam into a wiimote.
+Python prototype that aims to turn a webcam into a wiimote. 
 
 - Google MediaPipe for hand tracking
 - OpenCV for computer vision
